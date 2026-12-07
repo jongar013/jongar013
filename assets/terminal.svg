@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t">
+  <title id="t">Terminal: quién soy, mis proyectos, con qué trabajo y qué busco.</title>
+  <style>
+    text { font-family: Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace; font-size: 20px; }
+    .p { fill: #D9822B; }
+    .c { fill: #EDE7DC; }
+    .o { fill: #B9B2A7; }
+    .bar { fill: #A29C92; font-size: 16px; }
+    /* Visible por defecto: si el visor no anima, el texto se ve igual */
+    .l { animation: in .01s linear backwards; }
+    .cur { fill: #EDE7DC; animation: in .01s linear backwards, blink 1s step-end 5.2s 4; }
+    @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .l, .cur { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="600" rx="10" fill="#1E2124" stroke="#2C3034" stroke-width="2"/>
+  <path d="M1 44 H1199" stroke="#2C3034" stroke-width="2"/>
+  <circle cx="30" cy="22" r="7" fill="#3A3F44"/>
+  <circle cx="54" cy="22" r="7" fill="#3A3F44"/>
+  <circle cx="78" cy="22" r="7" fill="#3A3F44"/>
+  <text class="bar" x="600" y="28" text-anchor="middle">jon@santurtzi: ~</text>
+
+  <g class="l" style="animation-delay:.3s"><text x="40" y="96"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text></g>
+  <g class="l" style="animation-delay:.7s"><text class="o" x="40" y="128">Jon García · Técnico Superior en Telecomunicaciones e Informática</text></g>
+  <g class="l" style="animation-delay:.9s"><text class="o" x="40" y="160">Auditoría y automatización de procesos con IA</text></g>
+
+  <g class="l" style="animation-delay:1.5s"><text x="40" y="216"><tspan class="p">$ </tspan><tspan class="c">ls proyectos/</tspan></text></g>
+  <g class="l" style="animation-delay:1.9s"><text x="40" y="248"><tspan class="c">presupuestador-monroy</tspan><tspan class="o" x="360">presupuestos de obra para Reformas Monroy (en uso)</tspan></text></g>
+  <g class="l" style="animation-delay:2.1s"><text x="40" y="280"><tspan class="c">retribucion-flexible</tspan><tspan class="o" x="360">calcula el ahorro de IRPF con retribución flexible</tspan></text></g>
+  <g class="l" style="animation-delay:2.3s"><text x="40" y="312"><tspan class="c">armario</tspan><tspan class="o" x="360">app de ropa para el móvil, funciona sin conexión</tspan></text></g>
+
+  <g class="l" style="animation-delay:2.9s"><text x="40" y="368"><tspan class="p">$ </tspan><tspan class="c">cat stack.txt</tspan></text></g>
+  <g class="l" style="animation-delay:3.3s"><text class="o" x="40" y="400">Python · FastAPI · React · TypeScript · Supabase · Cloudflare · n8n</text></g>
+
+  <g class="l" style="animation-delay:3.9s"><text x="40" y="456"><tspan class="p">$ </tspan><tspan class="c">cat busco.txt</tspan></text></g>
+  <g class="l" style="animation-delay:4.3s"><text class="o" x="40" y="488">Trabajo en automatización o IA aplicada · Bilbao, híbrido o remoto</text></g>
+
+  <g class="l" style="animation-delay:4.9s"><text x="40" y="544"><tspan class="p">$ </tspan></text></g>
+  <rect class="cur" style="animation-delay:4.9s, 5.2s" x="66" y="528" width="11" height="22"/>
+</svg>
