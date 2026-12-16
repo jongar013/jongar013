@@ -30,7 +30,7 @@
   <g class="l" style="animation-delay:1.5s"><text x="40" y="216"><tspan class="p">$ </tspan><tspan class="c">ls proyectos/</tspan></text></g>
   <g class="l" style="animation-delay:1.9s"><text x="40" y="248"><tspan class="c">presupuestador-monroy</tspan><tspan class="o" x="360">presupuestos de obra para Reformas Monroy (en uso)</tspan></text></g>
   <g class="l" style="animation-delay:2.1s"><text x="40" y="280"><tspan class="c">retribucion-flexible</tspan><tspan class="o" x="360">calcula el ahorro de IRPF con retribución flexible</tspan></text></g>
-  <g class="l" style="animation-delay:2.3s"><text x="40" y="312"><tspan class="c">pelis-de-barrio</tspan><tspan class="o" x="360">recomienda películas a un grupo desde Letterboxd</tspan></text></g>
+  <g class="l" style="animation-delay:2.3s"><text x="40" y="312"><tspan class="c">recomendador-de-peliculas</tspan><tspan class="o" x="360">recomienda películas a un grupo desde Letterboxd</tspan></text></g>
   <g class="l" style="animation-delay:2.5s"><text x="40" y="344"><tspan class="c">armario</tspan><tspan class="o" x="360">app de ropa para el móvil, funciona sin conexión</tspan></text></g>
 
   <g class="l" style="animation-delay:3.1s"><text x="40" y="400"><tspan class="p">$ </tspan><tspan class="c">cat stack.txt</tspan></text></g>

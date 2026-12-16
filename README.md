@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="assets/terminal.svg" alt="Terminal con quién soy, mis proyectos (presupuestador para Reformas Monroy, calculadora de retribución flexible, Pelis de Barrio y Armario), con qué trabajo y qué busco" width="100%">
+<img src="assets/terminal.svg" alt="Terminal con quién soy, mis proyectos (presupuestador para Reformas Monroy, calculadora de retribución flexible, recomendador de películas y Armario), con qué trabajo y qué busco" width="100%">
 
 <br><br>
 
@@ -18,5 +18,5 @@
 
 - **Presupuestador Monroy.** Programa de presupuestos de obra para Reformas Monroy: lee las partidas desde texto, Excel, PDF, Word o una foto y las pasa al modelo de presupuesto de la empresa, con accesos para administración, encargados y empleados. El código es privado.
 - **[Calculadora de retribución flexible](https://github.com/jongar013/retribucion-flexible).** Estima cuánto IRPF se ahorra cobrando parte del sueldo en comida, transporte, guardería o seguro médico, con los límites de la ley. [Pruébala](https://jongar013.github.io/retribucion-flexible/).
-- **[Pelis de Barrio](https://github.com/jongar013/pelis-de-barrio).** Recomienda 10 películas a una persona o a un grupo a partir de su Letterboxd: TMDB da las candidatas y una IA elige y explica el porqué, sin poder inventarse títulos. Dice en qué plataforma verlas en España.
+- **[Recomendador de películas](https://github.com/jongar013/recomendador-de-peliculas).** Recomienda 10 películas a una persona o a un grupo a partir de su Letterboxd: TMDB da las candidatas y una IA elige y explica el porqué, sin poder inventarse títulos. Dice en qué plataforma verlas en España.
 - **[Armario](https://github.com/jongar013/armario).** App para organizar la ropa desde el móvil, con fotos y conjuntos. Funciona sin conexión. [Pruébala](https://armario.jongarciagonzalez.me).
